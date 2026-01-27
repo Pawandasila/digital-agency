@@ -10,8 +10,8 @@ const Contact = () => {
               Let's Scale <br/> Your Brand.
             </h2>
             <div className="flex flex-col gap-6">
-               <a href="mailto:hello@rivixo.ai" className="text-2xl hover:text-gray-400 transition-colors flex items-center gap-4">
-                 <Mail /> hello@rivixo.ai
+               <a href="mailto:hello@Rivixo.in" className="text-2xl hover:text-gray-400 transition-colors flex items-center gap-4">
+                 <Mail /> hello@Rivixo.in
                </a>
                <a href="tel:+917037148779" className="text-2xl hover:text-gray-400 transition-colors flex items-center gap-4">
                  <Phone /> +91 7037148779
@@ -41,7 +41,7 @@ const Contact = () => {
         </div>
 
         <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/10 text-xs font-bold uppercase tracking-widest text-gray-500">
-           <p>© 2025 Rivixo.AI. All rights reserved.</p>
+           <p>© 2025 Rivixo.in. All rights reserved.</p>
            <div className="flex gap-8 mt-4 md:mt-0">
              <a href="#" className="hover:text-white">Instagram</a>
              <a href="#" className="hover:text-white">LinkedIn</a>

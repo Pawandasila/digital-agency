@@ -130,7 +130,7 @@ const Hero = () => {
 
         <div className="hero-text grid md:grid-cols-2 gap-12 items-end border-t border-white/20 pt-8 pb-12">
           <p className="text-lg md:text-xl text-gray-400 max-w-5xl leading-relaxed">
-            At Rivixo.AI, we help startups, SMEs, clinics, retail stores, institutes, personal brands and enterprises scale online through powerful marketing, automation & technology
+            At Rivixo.in, we help startups, SMEs, clinics, retail stores, institutes, personal brands and enterprises scale online through powerful marketing, automation & technology
           </p>
           <div className="flex gap-6 md:justify-end">
             <button className="h-14 px-8 rounded-full bg-white text-black font-bold uppercase tracking-wider hover:bg-gray-200 transition-colors">

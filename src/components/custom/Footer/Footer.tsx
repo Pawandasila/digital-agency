@@ -32,20 +32,20 @@ const Footer = () => {
                     <div>
                         <h4 className="font-bold uppercase tracking-widest text-sm mb-6 text-gray-500">Contact</h4>
                         <p className="text-sm text-gray-400 mb-2">India (Global HQ)</p>
-                        <p className="text-sm text-gray-400">hello@rivixo.ai</p>
+                        <p className="text-sm text-gray-400">hello@Rivixo.in</p>
                         <p className="text-sm text-gray-400">+91 7037148779</p>
                     </div>
                 </div>
 
                 <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-[10px] uppercase tracking-widest text-gray-600 font-bold">
-                    <p>© 2025 RIVIXO.AI. All Rights Reserved.</p>
+                    <p>© 2025 Rivixo.in. All Rights Reserved.</p>
                     <p className="mt-2 md:mt-0">Designed & Developed by RIVIXO</p>
                 </div>
             </div>
             
             
             <div className="flex justify-center mt-12 select-none pointer-events-none opacity-70">
-                <h1 className="text-[18vw] leading-none font-black text-white tracking-tighter">RIVIXO.AI</h1>
+                <h1 className="text-[18vw] leading-none font-black text-white tracking-tighter">Rivixo.in</h1>
             </div>
         </footer>
     );

@@ -74,7 +74,7 @@ const Preloader = ({ onComplete }: PreloaderProps) => {
       <div className="curtain-top flex-1 bg-black w-full relative flex items-end justify-center border-b border-white/10 z-20">
         <div className="loader-text-container pb-6 overflow-hidden">
           <div className="loader-text text-white text-2xl md:text-4xl font-black uppercase tracking-tighter translate-y-full opacity-0">
-            Rivixo.AI
+            Rivixo.in
           </div>
         </div>
       </div>

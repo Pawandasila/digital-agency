@@ -49,7 +49,7 @@ const Testimonials = () => {
             <Twitter size={16} />
           </div>
           <p className="text-gray-300 mb-6 text-sm leading-relaxed">
-            "Rivixo.AI increased my store’s sales through reels & ads. We now
+            "Rivixo.in increased my store’s sales through reels & ads. We now
             get daily customers from Instagram and Google. The ROI has been
             incredible."
           </p>
@@ -89,7 +89,7 @@ const Testimonials = () => {
             <Instagram size={16} />
           </div>
           <p className="text-white text-lg font-medium mb-6 leading-relaxed">
-            "Rivixo.AI built our website, ads and chatbot. Now our entire
+            "Rivixo.in built our website, ads and chatbot. Now our entire
             business runs digitally and efficiently. The automation saves us
             hours every day. I was amazed by the quality of the content
             including videos."

@@ -32,7 +32,7 @@ const About = () => {
             
             <div className="relative">
                 <p className="text-gray-400 text-lg leading-relaxed mb-8">
-                  Rivixo.AI is a full-stack digital growth company dedicated to helping every type of business succeed online. From local shops to global startups, we create custom strategies that build brand visibility.
+                  Rivixo.in is a full-stack digital growth company dedicated to helping every type of business succeed online. From local shops to global startups, we create custom strategies that build brand visibility.
                 </p>
                 <div className="bg-[#111] p-8 border border-white/10 relative overflow-hidden group">
                     <div className="absolute top-0 right-0 p-6 opacity-10">
@@ -41,7 +41,7 @@ const About = () => {
                     <div className="relative z-10">
                     <h4 className="text-lg font-bold mb-4 uppercase text-gray-500 tracking-widest">Founder's Word</h4>
                     <p className="text-xl font-light italic text-gray-300 mb-6 leading-relaxed">
-                        "Every business has unlimited potential — it simply needs the right digital push. At Rivixo.AI, we don’t chase trends. We build real strategies."
+                        "Every business has unlimited potential — it simply needs the right digital push. At Rivixo.in, we don’t chase trends. We build real strategies."
                     </p>
                     <div className="flex items-center gap-4">
                         <div className="w-10 h-10 bg-linear-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold text-xs">AP</div>
